@@ -2,7 +2,7 @@
 
 Sample REST API built with ASP.NET Core targeting .NET 9.
 
-## Building and Running
+## Building and Running the Application
 
 Use the .NET SDK 9.0 to build and run the project:
 
